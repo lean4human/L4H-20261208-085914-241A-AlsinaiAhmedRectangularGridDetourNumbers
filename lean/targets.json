@@ -24,6 +24,30 @@
           "value": "两个极值在两边均至少为二的整个矩形网格图族上恒定，涵盖奇数阶网格和宽度为三的网格。"
         }
       },
+      "review": {
+        "boundary_cases": "At 2 × 2 the ladder is a four-cycle. Any side of order two is covered by Theorem 2.10(i). A side of order one gives a path, and total order one lies outside the graph domain of the paper.",
+        "correspondence": {
+          "conclusion": "The least and greatest cardinalities of inclusion-maximal DDD sets are both attained at two.",
+          "correspondence": "The bipartition is by parity of the sum of coordinates. With both dimensions at least three, opposite-color pairs in odd order have longest paths with mn−1 vertices, and in even order each corner has Hamiltonian paths to opposite-color vertices. For the even three-row case the corner position excludes forbidden endpoint case (F3). On ladders the paper constructs the analogous corner paths. In all cases Theorem 3.9 supplies the two values.",
+          "definitions": "The graph is the product of paths on m and n vertices. The detour distance maximizes the number of edges over simple paths. DDD sets are nonempty proper sets with pairwise distinct distances from each outside observer.",
+          "hypotheses": "Both side orders m and n are natural numbers at least two. Every graph in this family is finite, simple, connected and has at least four vertices.",
+          "reviewer": "site-review-Qr7YKVBV_rMj6zOKqMq8lVU0U_MOSwqstdG0PLfW_tc",
+          "scope": "The paper leaves the word “grids” undefined. The title and statement specify the rectangular interpretation with both side orders at least two and give the degenerate path values as context. The other six graph families in Problem 4.3 are separate clauses.",
+          "source_statement": "Ammar Alsinai and Hanan Ahmed, Detour different-distance sets in graphs, arXiv:2611.26653v1, §4, printed p. 13, Problem 4.3, “both numbers for grids”. Definition 1.1 and its maximality convention are on pp. 1–2."
+        },
+        "dependencies": "The formal target uses Mathlib. Lean independently verifies the reduction to two saturating vertices per checkerboard class. A proof of this remaining grid path obligation is available in writing, with its grid-specific Lean witnesses still open.",
+        "domains": "The parameters are orders of the two path factors. The vertex set is Fin m × Fin n and DDD sets are finsets of that vertex type.",
+        "evidence": {
+          "audit_sha256": "d8759cbda73a73d4efb0e4f79b73405a033c1ec9cfcc7821e92dd00b6cabc3d4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6e50460f8c97ea076282f80c77906d0c939e29cc1895ec89da50cacdf5f5d789"
+        },
+        "nonvacuity": "Singletons are proper DDD sets in all target graphs, so inclusion-maximal DDD sets exist by finiteness. The asserted extrema require actual attainment at two.",
+        "preparer": "site-publication-7a27b437f19d31385e0ee77e38128c63dc1e28bb",
+        "reviewer": "site-review-Qr7YKVBV_rMj6zOKqMq8lVU0U_MOSwqstdG0PLfW_tc",
+        "source_sha256": "95a94997f366f4bb55e556aa99acb50ed222b926d4f9c209fff6ded628e35c23",
+        "target_digest": "3b75054df5af00a704c34dfa6d1a76fe099e33423d6c453568f24ac7b487987b"
+      },
       "source": {
         "authors": [
           "Ammar Alsinai",
@@ -35,7 +59,7 @@
         "revision": "7a27b437f19d31385e0ee77e38128c63dc1e28bb",
         "sha256": "95a94997f366f4bb55e556aa99acb50ed222b926d4f9c209fff6ded628e35c23"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3b75054df5af00a704c34dfa6d1a76fe099e33423d6c453568f24ac7b487987b"
     }
   }
