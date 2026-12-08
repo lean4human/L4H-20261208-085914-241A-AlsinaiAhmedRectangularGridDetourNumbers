@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-085914-241A-AlsinaiAhmedRectangularGridDetourNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For $m,n\\ge2$, let $G_{m,n}=P_m\\square P_n$. Its vertices are $(i,j)$ with $0\\le i<m$ and $0\\le j<n$. Two vertices are adjacent when one coordinate agrees and the other differs by one.\n\nThe detour distance $D_G(u,v)$ is the number of edges in a longest simple path from $u$ to $v$, with $D_G(u,u)=0$. The geodesic distance $d_G(u,v)$ uses a shortest path. A nonempty proper vertex set $S$ is a detour different-distance set (DDD set) when for each $w\\notin S$, the detour distances $D_G(w,u)$ for $u\\in S$ are pairwise distinct. Such a set is maximal if no DDD set properly contains it. The lower number $\\mathrm{dd}_D(G)$ and the upper number $\\mathrm{DD}_D(G)$ are the least and greatest cardinalities of these inclusion-maximal sets.\n\nShow for every $m,n\\ge2$ that\n$$\n\\mathrm{dd}_D(G_{m,n})=\\mathrm{DD}_D(G_{m,n})=2.\n$$\nThus at least one inclusion-maximal DDD set has size two, and every inclusion-maximal DDD set has size two.\n\nTheorem 2.10(i) gives the value two for both numbers when $\\min(m,n)=2$, since $P_k\\square P_2$ is the ladder $L_k$ for $k\\ge2$. With a one-vertex factor and $k=\\max(m,n)\\ge2$, the product is the path $P_k$. For $k\\ge3$, Theorems 2.1(i) and 1.4(i) give the upper number $k-1$ and the lower number $k-1$ if $k-1$ is a power of two, or $(k-1)/r+1$ otherwise, with $r$ the largest odd prime divisor of $k-1$. For $P_2$, both numbers are one by Definition 1.1. The one-vertex graph is outside the paper's order range.",
+          "title": "The Lower and Upper Detour Different-Distance Numbers of Rectangular Grid Graphs (Alsinai–Ahmed, Problem 4.3)",
+          "value": "The two extremal cardinalities are constant throughout the rectangular-grid family with both sides at least two, including odd-order grids and width-three grids."
+        },
+        "zh": {
+          "statement": "对 $m,n\\ge2$，令 $G_{m,n}=P_m\\square P_n$。顶点为 $(i,j)$，其中 $0\\le i<m$ 且 $0\\le j<n$。当两个顶点的一个坐标相同而另一个坐标相差一时，它们相邻。\n\n绕行距离 $D_G(u,v)$ 是从 $u$ 到 $v$ 的最长简单路径的边数，并令 $D_G(u,u)=0$。测地距离 $d_G(u,v)$ 取最短路径的边数。若非空真顶点子集 $S$ 满足对每个 $w\\notin S$，其到各个 $u\\in S$ 的绕行距离 $D_G(w,u)$ 两两不同，则称 $S$ 为绕行异距集（DDD 集）。若不存在真包含 $S$ 的绕行异距集，则称 $S$ 为极大。下绕行异距数 $\\mathrm{dd}_D(G)$ 和上绕行异距数 $\\mathrm{DD}_D(G)$ 分别是这些按包含关系极大的集合的最小和最大基数。\n\n证明对所有 $m,n\\ge2$ 都有\n$$\n\\mathrm{dd}_D(G_{m,n})=\\mathrm{DD}_D(G_{m,n})=2.\n$$\n这要求存在一个大小为二的极大绕行异距集，且每个极大绕行异距集的大小都为二。\n\n当 $\\min(m,n)=2$ 时，$P_k\\square P_2$ 是梯图 $L_k$，其中 $k\\ge2$，由定理 2.10(i) 可知两数均为二。若一个因子只有一个顶点，且 $k=\\max(m,n)\\ge2$，则乘积是路径 $P_k$。对 $k\\ge3$，定理 2.1(i) 与 1.4(i) 给出上数 $k-1$。当 $k-1$ 是二的幂时，下数为 $k-1$，其余情形为 $(k-1)/r+1$，其中 $r$ 是 $k-1$ 的最大奇素因子。对 $P_2$，由定义 1.1 可知两数均为一。单顶点图超出原文的阶数范围。",
+          "title": "矩形网格图的下、上绕行异距数（Alsinai 与 Ahmed，问题 4.3）",
+          "value": "两个极值在两边均至少为二的整个矩形网格图族上恒定，涵盖奇数阶网格和宽度为三的网格。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ammar Alsinai",
+          "Hanan Ahmed"
+        ],
+        "locator": "§4, p. 13, Problem 4.3, the clause asking for both numbers for grids. Definition 1.1 and inclusion-maximality are on pp. 1–2.",
+        "path": "README.md",
+        "prior_credit": "Alsinai and Ahmed posed the grid clause and proved the path and ladder boundary results and the saturating-vertices criterion in Theorem 3.9. The uniform value two follows by that criterion and the rectangular longest-path theorem of Fatemeh Keshavarz-Kohjerdi, Alireza Bagheri and Asghar Asgharian-Sardroud (2012). The color-compatible Hamiltonian case uses the characterization of Itai, Papadimitriou and Szwarcfiter (1982).",
+        "revision": "7a27b437f19d31385e0ee77e38128c63dc1e28bb",
+        "sha256": "95a94997f366f4bb55e556aa99acb50ed222b926d4f9c209fff6ded628e35c23"
+      },
+      "state": "preparing",
+      "target_digest": "3b75054df5af00a704c34dfa6d1a76fe099e33423d6c453568f24ac7b487987b"
+    }
+  }
 }
