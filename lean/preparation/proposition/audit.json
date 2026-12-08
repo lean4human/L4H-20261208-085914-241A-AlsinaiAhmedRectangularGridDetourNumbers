@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At m=n=2 the graph is a four-cycle. A side of order two gives a ladder, subject to swapping factors.",
+      "clause": "grid-graph",
+      "conclusion": "The frozen graph is the Cartesian product P_m □ P_n.",
+      "definitions": "Mathlib pathGraph connects consecutive vertices and boxProd changes one coordinate along an edge while keeping the other fixed.",
+      "dependencies": "Mathlib SimpleGraph.pathGraph and SimpleGraph.boxProd.",
+      "hypotheses": "Both factors are paths on the specified number of vertices.",
+      "nonvacuity": "These graphs have mn ≥ 4 vertices and are connected because both path factors are connected.",
+      "quantifiers": "For each natural m and n with 2 ≤ m and 2 ≤ n, the graph has vertex type Fin m × Fin n.",
+      "scope_and_credit": "Problem 4.3 uses “grids” without defining it. This publication explicitly identifies the rectangular family and records the path case separately in its statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The length-zero trivial walk is the unique simple path from a vertex to itself.",
+      "clause": "detour-distance",
+      "conclusion": "GridDDD.detourDistance is the detour metric from the source.",
+      "definitions": "Walk.IsPath imposes distinct vertices and Walk.length counts edges. The natural-number supremum is the greatest attainable length.",
+      "dependencies": "Mathlib simple walks and natural-number supremum.",
+      "hypotheses": "Finite connectedness gives a nonempty bounded length set for each pair.",
+      "nonvacuity": "Any two vertices have a simple path, and a simple path has at most mn−1 edges.",
+      "quantifiers": "For every ordered pair of vertices, the path-length set ranges over all simple walks from the first vertex to the second.",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed define detour distance on p. 1, citing Chartrand, Johns and Tian.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Singletons satisfy the condition in these grids. The full vertex set is excluded.",
+      "clause": "ddd-sets",
+      "conclusion": "GridDDD.IsDDD expresses Definition 1.1 and Maximal quantifies over DDD supersets.",
+      "definitions": "S is a finite set of vertices. Maximal GridDDD.IsDDD uses the inclusion order on finsets.",
+      "dependencies": "Mathlib Finset supplies membership and the inclusion order used by Maximal.",
+      "hypotheses": "The finset S is nonempty and properly contained in the full vertex set.",
+      "nonvacuity": "The finite family of DDD sets contains every singleton and therefore has at least one inclusion-maximal member.",
+      "quantifiers": "For every outside vertex w and distinct u,v in S, their detour distances from w must differ.",
+      "scope_and_credit": "Definition 1.1 and its discussion of inclusion-maximality, pp. 1–2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Width two is Theorem 2.10(i). Width one is a path and its values are recorded separately using Theorems 2.1(i) and 1.4(i), with P₂ handled by Definition 1.1.",
+      "clause": "attained-extrema",
+      "conclusion": "The conjunction of IsLeast and IsGreatest at 2 asserts membership and bounds all maximal orders above and below by 2.",
+      "definitions": "GridDDD.maximalOrders is the set of cardinalities of inclusion-maximal DDD sets.",
+      "dependencies": "The target uses only Mathlib. The written argument uses Theorem 3.9 and the rectangular longest-path theorem.",
+      "hypotheses": "The domain is rectangular grids with both side orders at least two.",
+      "nonvacuity": "An opposite-color pair is DDD by Lemma 3.8. In this family the saturation argument makes each opposite-color pair inclusion-maximal.",
+      "quantifiers": "For all natural m,n ≥ 2, both extremal assertions hold.",
+      "scope_and_credit": "Both extremal numbers are the single rectangular-grid clause of Problem 4.3. The general inference combines Alsinai–Ahmed with Keshavarz-Kohjerdi, Bagheri and Asgharian-Sardroud (2012) and uses the Itai–Papadimitriou–Szwarcfiter Hamiltonian characterization (1982).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6e50460f8c97ea076282f80c77906d0c939e29cc1895ec89da50cacdf5f5d789",
+  "repository": "lean4human/L4H-20261208-085914-241A-AlsinaiAhmedRectangularGridDetourNumbers",
+  "reviewer_operation": "site-review-Qr7YKVBV_rMj6zOKqMq8lVU0U_MOSwqstdG0PLfW_tc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen publication explicitly instantiates the rectangular-grid clause of Problem 4.3. Its dimensions and adjacency specify the graph family, the simple-path supremum represents the source distance, and the DDD predicate and the inclusion order represent Definition 1.1 and its maximality convention. IsLeast and IsGreatest retain both requested values, including attainment. The text identifies the ladder and path boundaries and preserves the original authorship and the separate contributions behind the written argument.",
+  "source_digest": "95a94997f366f4bb55e556aa99acb50ed222b926d4f9c209fff6ded628e35c23",
+  "target_id": "proposition"
+}
